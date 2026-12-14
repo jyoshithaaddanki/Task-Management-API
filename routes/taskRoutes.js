@@ -21,7 +21,7 @@ router.route("/")
 // Get, update and delete a task by ID
 router.route("/:id")
   .get(getTask)
-  .put(updateTask)
+  .patch(updateTask)
   .delete(deleteTask);
 
 module.exports = router;

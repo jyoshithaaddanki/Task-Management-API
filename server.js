@@ -1,37 +1,35 @@
+
 require("dotenv").config();
 
 const express = require("express");
 const cors = require("cors");
 const connectDB = require("./config/db");
 const taskRoutes = require("./routes/taskRoutes");
+const errorMiddleware = require("./middleware/errorMiddleware");
 
 const app = express();
 
-// Middleware
 app.use(cors());
 app.use(express.json());
 
-// Home route
 app.get("/", (req, res) => {
-  res.json({
+  res.status(200).json({
     success: true,
     message: "Task Management API is running",
   });
 });
 
-// Task routes
 app.use("/api/tasks", taskRoutes);
+app.use(errorMiddleware);
 
-// Server port
 const PORT = process.env.PORT || 5000;
 
-// Start server
-const startServer = async () => {
-  await connectDB();
+app.listen(PORT, async () => {
+  console.log(`Server running on port ${PORT}`);
 
-  app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-  });
-};
-
-startServer();
+  try {
+    await connectDB();
+  } catch (error) {
+    console.error("MongoDB Connection Failed:", error.message);
+  }
+});
