@@ -1,32 +1,50 @@
-# Task Management API
+# 🚀 Task Management API
 
-A RESTful Task Management API built using **Node.js, Express.js, MongoDB, and Mongoose**. It allows users to create, view, update, delete, search, and manage tasks efficiently.
+### A RESTful Backend Application for Efficient Task Management
 
-## Features
+A simple and powerful Task Management API built using Node.js, Express.js, MongoDB, and Mongoose. This project helps users create, manage, update, track, and delete tasks through RESTful API endpoints.
 
-- Create new tasks
-- Retrieve all tasks
-- Get a task by ID
-- Update existing tasks
-- Delete tasks
-- Filter tasks by status and priority
-- Search tasks by title or description
-- Sort tasks
-- View task summary statistics
-- Input validation and error handling
-- MongoDB database integration
+---
 
-## Technologies Used
+## 🌐 Live Demo
 
-- Node.js
-- Express.js
-- MongoDB
-- Mongoose
-- JavaScript
-- REST API
-- Postman
+**Live API:** https://task-management-api-kine.onrender.com
 
-## Project Structure
+**API Status:** 🟢 Live
+
+---
+
+## ✨ Features
+
+- ✅ Create New Tasks
+- 📋 View All Tasks
+- 🔍 Search Tasks
+- 📝 Update Existing Tasks
+- 🗑️ Delete Tasks
+- 🎯 Filter Tasks by Status
+- ⚡ Manage Task Priority
+- 📊 Task Summary Statistics
+- 🔗 RESTful API Integration
+- 🗄️ MongoDB Database Connection
+
+---
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Node.js | Backend Runtime |
+| Express.js | Backend Framework |
+| MongoDB | Database |
+| Mongoose | Database Management |
+| JavaScript | Programming Language |
+| Postman | API Testing |
+| Render | Cloud Deployment |
+| GitHub | Version Control |
+
+---
+
+## 📂 Project Structure
 
 ```text
 Task-Management-API/
@@ -40,91 +58,108 @@ Task-Management-API/
 │   └── Task.js
 ├── routes/
 │   └── taskRoutes.js
-├── .env
-├── .gitignore
 ├── server.js
 ├── package.json
+├── .gitignore
 └── README.md
 ```
 
-## Installation and Setup
+---
 
-1. Clone the repository:
+## 🔗 API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/` | Check API Status |
+| POST | `/api/tasks` | Create Task |
+| GET | `/api/tasks` | Get All Tasks |
+| GET | `/api/tasks/:id` | Get Task by ID |
+| PUT | `/api/tasks/:id` | Update Task |
+| DELETE | `/api/tasks/:id` | Delete Task |
+| GET | `/api/tasks/summary` | Task Statistics |
+
+---
+
+## 📌 Sample JSON
+
+```json
+{
+  "title": "Complete Project",
+  "description": "Finish Task Management API",
+  "status": "Pending",
+  "priority": "High"
+}
+```
+
+---
+
+## ⚙️ Installation and Setup
+
+**1. Clone Repository**
 
 ```bash
 git clone https://github.com/jyoshithaaddanki/Task-Management-API.git
 ```
 
-2. Open the project folder:
+**2. Navigate to Project**
 
 ```bash
 cd Task-Management-API
 ```
 
-3. Install dependencies:
+**3. Install Dependencies**
 
 ```bash
 npm install
 ```
 
-4. Configure the `.env` file:
+**4. Configure Environment Variables**
+
+Create a `.env` file:
 
 ```env
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
 ```
 
-5. Start the development server:
+**5. Run the Application**
 
 ```bash
 npm run dev
 ```
 
-The API will run at:
+Server runs at:
 
 `http://localhost:5000`
 
-## API Endpoints
+---
 
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/` | Check API status |
-| POST | `/api/tasks` | Create a task |
-| GET | `/api/tasks` | Get all tasks |
-| GET | `/api/tasks/:id` | Get task by ID |
-| PUT | `/api/tasks/:id` | Update a task |
-| DELETE | `/api/tasks/:id` | Delete a task |
-| GET | `/api/tasks/summary` | Get task statistics |
+## 🚀 Deployment
 
-## Sample Task Data
+- Backend Hosting: Render
+- Database: MongoDB
+- Repository: GitHub
 
-```json
-{
-  "title": "Complete project",
-  "description": "Finish the Task Management API",
-  "status": "Pending",
-  "priority": "High"
-}
-```
+**Live URL:** https://task-management-api-kine.onrender.com
 
-## Task Status
+---
 
-- Pending
-- In Progress
-- Completed
+## 🎯 Project Objective
 
-## Task Priority
+The main objective of this project is to develop a reliable backend application that demonstrates REST API development, database integration, CRUD operations, and cloud deployment.
 
-- Low
-- Medium
-- High
+---
 
-## Developer
+## 👩‍💻 Developed By
 
 **Jyoshitha Addanki**
 
+B.Tech – Computer Science and Engineering
+
 GitHub: https://github.com/jyoshithaaddanki
 
-## License
+---
 
-This project is created for educational purposes as part of the SheBuilds Milestone Projects.
+⭐ If you find this project useful, don't forget to give it a star!
+
+**Built with ❤️ using Node.js and MongoDB.**
