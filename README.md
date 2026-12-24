@@ -119,7 +119,7 @@ Create a `.env` file:
 
 ```env
 PORT=5000
-MONGO_URI=your_mongodb_connection_string
+MONGO_URI=mongodb+srv://jyoshithaaddanki7_db_user:Ji8gFZ5JfpVCT3MU@cluster0.kkzzlqe.mongodb.net/taskmanagement?retryWrites=true&w=majority
 ```
 
 **5. Run the Application**
